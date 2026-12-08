@@ -9,7 +9,7 @@
   "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4154/app-ota-lite.apk",
   "liteSha256": "f681cab7d6e604d2c55c6785e355e8800a0d243b58c8e8f68405deb77fb8a439",
   "liteSize": 49478418,
-  "publishedAt": "2026-12-08T18:41:34+08:00",
+  "publishedAt": "2026-12-08T18:45:00+08:00",
   "forceUpdate": false,
-  "releaseNotes": "【🏛️ 留声闪记 FLASH MEMO v1.0.0 (4154)】"
+  "releaseNotes": "加固录音停录保存与异常恢复、校验原声 WAV 完整性，并支持详情页与列表波形点按/拖动定位回听。"
 }

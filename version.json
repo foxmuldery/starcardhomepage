@@ -1,15 +1,15 @@
 {
   "version": "1.0.0",
-  "buildNumber": 4157,
+  "buildNumber": 4154,
   "channel": "beta",
-  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4157/app-release.apk",
-  "sha256": "a16f419da967586681d6bd1338d99ff028a9886756373a2c160958cb5175ccf5",
-  "size": 208480172,
-  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4157/app-ota-lite.apk",
-  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4157/app-ota-lite.apk",
-  "liteSha256": "2d778936b36b6663d853439a4308ba9e619390631301672bbd1ebd796d1d5f4a",
-  "liteSize": 48311304,
-  "publishedAt": "2026-12-10T17:43:15+08:00",
+  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4154/app-release.apk",
+  "sha256": "739aaff3404c27e55be5bd6bbeab26a182f6a3981ffc5d29bce421187014a247",
+  "size": 209625944,
+  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4154/app-ota-lite.apk",
+  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4154/app-ota-lite.apk",
+  "liteSha256": "f681cab7d6e604d2c55c6785e355e8800a0d243b58c8e8f68405deb77fb8a439",
+  "liteSize": 49478418,
+  "publishedAt": "2026-12-08T10:42:16Z",
   "forceUpdate": false,
-  "releaseNotes": "新增「一键匿名诊断上报」（本地 10 次启动环形日志 + 关于页一键上报回显 12 位短单号 + 默认关闭的异常自动上报开关，零自由文本/零录音/零笔记直连 fm-diag.foxlaoy.com），并包含 FM01-FM21 预发安全与合规审计全量修复及大爆炸点选不弹键盘修复。"
+  "releaseNotes": "加固录音停录保存与异常恢复、校验原声 WAV 完整性，并支持详情页与列表波形点按/拖动定位回听。\n\n已安装的用户可在「设置 → 系统 → 检查更新」覆盖升级。首次安装请选择包含离线识别模型的全量包 `app-release.apk`。已缓存模型的用户也可以选择轻量包 `app-ota-lite.apk`。"
 }

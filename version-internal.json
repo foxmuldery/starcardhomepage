@@ -1,15 +1,17 @@
 {
-  "version": "1.0.0",
-  "buildNumber": 4165,
+  "version": "1.0.2",
+  "buildNumber": 4168,
   "channel": "internal",
-  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4165/app-release.apk",
-  "sha256": "e8b5f66dc51256a256317dcc715af8557c22ef49f56cc020732e55287605b9de",
-  "size": 208630236,
-  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4165/app-ota-lite.apk",
-  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.0-4165/app-ota-lite.apk",
-  "liteSha256": "bb6fe2ecf26ee448dc2eba68ecdcfb1f146ff8014a842bd4c4b6049fde4cebaa",
-  "liteSize": 48461364,
-  "publishedAt": "2026-12-15T23:09:50+08:00",
+  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.2-4168/app-release.apk",
+  "sha256": "260ff7e8dcbbd091c6f5c763ce2f0e5d892c4a31536616cec54369cfc53c93bf",
+  "size": 208740560,
+  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.2-4168/app-ota-lite.apk",
+  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.2-4168/app-ota-lite.apk",
+  "liteSha256": "3e870957132a072fde8cfb2e63987bb19a253f0d4df59fd2ca0d3574f9403041",
+  "liteSize": 48571672,
+  "publishedAt": "2026-12-23T15:04:12+08:00",
   "forceUpdate": false,
-  "releaseNotes": "补齐日语和韩语界面翻译，覆盖首页、设计博物馆、长图分享、操作手册和多端备份。优化折叠屏和窄屏显示，保留自定义分类与笔记原文。"
+  "releaseNotes": "正式版 v1.0.2 (4168)：新增 4 款中文字体即时切换（系统默认/宋体衬线/霞鹜文楷/等宽字体）；新增 Wear OS 手表协同与机械表盘入口；大幅加固离线语音转写、热更新回滚防死循环、前台录音防误杀、手表音频原子落盘与折叠屏隐私锁；修复首页两行中文语音卡底边微裁与 Pro 页买断跳转官网。",
+  "mirrorApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.2-4168/app-release.apk",
+  "mirrorLiteApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.2-4168/app-ota-lite.apk"
 }

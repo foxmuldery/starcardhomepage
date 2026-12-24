@@ -1,24 +1,24 @@
 {
   "version": "1.0.3",
-  "buildNumber": 4170,
+  "buildNumber": 4171,
   "channel": "beta",
-  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4170/app-release.apk",
-  "sha256": "b7d7636813355de6bffc2e5345972a63019adaac6b34efbcd54e72bd18a5960a",
-  "size": 208354176,
-  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4170/app-ota-lite.apk",
-  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4170/app-ota-lite.apk",
-  "liteSha256": "8460c175d4e07c7c0167b2bf31ad1f60d37e8482505cfc8ae8299c385960d2a0",
-  "liteSize": 48185408,
-  "publishedAt": "2026-12-24T12:15:51+08:00",
+  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4171/app-release.apk",
+  "sha256": "50a9ba285f981f07a6c0e8349b90a3052945fe6b67ecd74ad11bf6a5ad4504ea",
+  "size": 209263984,
+  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4171/app-ota-lite.apk",
+  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4171/app-ota-lite.apk",
+  "liteSha256": "b33d30836775f20215042b0f14d70609ae43d0a78cea3c9b5017cf1bf75cae5d",
+  "liteSize": 49094988,
+  "publishedAt": "2026-12-24T14:13:17+08:00",
   "forceUpdate": false,
-  "releaseNotes": "v1.0.3 (4170)：为全部 4 款桌面小组件（迷你闪录 1×1、一键闪录 2×2、声波小票 4×2、笔记本 2×2）新增静态真实预览图，在小米 HyperOS 等桌面添加器中直接展示小组件实景；精简小组件名称去掉冗余前缀，避免标题被截断。同时包含 v1.0.3 全部更新（全新 Co27 图标、1×1 迷你闪录小组件、多选纯文本复制、离线录音与防尘罩解锁优化）。",
+  "releaseNotes": "v1.0.3 (4171)：修复 1×1 与 2×2 录音桌面小组件在小米 HyperOS 等非方形桌面格子中被裁边拉长的问题，改用透明底座与 1:1 等比圆角拉丝铝图（内置待机黑孔与录音红灯双态），完整保留圆形凹槽与右上角状态孔；同步更新小组件选择器预览图。包含 v1.0.3 全部新特性与修复。",
   "notesI18n": {
-    "zh-Hans": "v1.0.3 (4170)：为全部 4 款桌面小组件（迷你闪录 1×1、一键闪录 2×2、声波小票 4×2、笔记本 2×2）新增静态真实预览图，在小米 HyperOS 等桌面添加器中直接展示小组件实景；精简小组件名称去掉冗余前缀，避免标题被截断。同时包含 v1.0.3 全部更新（全新 Co27 图标、1×1 迷你闪录小组件、多选纯文本复制、离线录音与防尘罩解锁优化）。",
-    "zh-Hant": "v1.0.3 (4170)：為全部 4 款桌面小工具（迷你閃錄 1×1、一鍵閃錄 2×2、聲波小票 4×2、筆記本 2×2）新增靜態真實預覽圖，在小米 HyperOS 等桌面新增器中直接顯示小工具實景；精簡小工具名稱去除冗餘前綴，避免標題被截斷。同時包含 v1.0.3 全部更新（全新 Co27 圖示、1×1 迷你閃錄小工具、多選純文字複製、離線錄音與防塵罩解鎖最佳化）。",
-    "en": "v1.0.3 (4170): Added real static preview images for all 4 home-screen widgets (Mini Record 1×1, Quick Record 2×2, Latest Memo 4×2, Notebook 2×2) so Xiaomi HyperOS and OEM widget pickers display each widget's actual look; shortened widget labels by removing redundant prefixes so titles are never truncated. Includes all v1.0.3 upgrades (Co27 icon, 1×1 Mini Record widget, plain-text Copy Text action, and offline recording/unlock polish).",
-    "ja": "v1.0.3 (4170)：全4種のホーム画面ウィジェット（ミニ録音 1×1、ワンタップ録音 2×2、最新のメモ 4×2、ノート 2×2）に実物プレビュー画像を追加し、Xiaomi HyperOS などのウィジェット一覧で実際の見た目をそのまま表示できるようになりました。ウィジェット名から冗長な接頭辞を省いて見切れを防止しています。v1.0.3 の全改善（Co27 アイコン、1×1 ミニ録音ウィジェット、本文のみコピー、オフライン録音・ロック解除改善）も含みます。",
-    "ko": "v1.0.3 (4170): 4종의 홈 화면 위젯(미니 녹음 1×1, 원탭 녹음 2×2, 최신 메모 4×2, 노트 2×2) 모두에 실제 모양의 정적 미리보기 이미지를 추가하여 Xiaomi HyperOS 등 위젯 선택기에서 실제 위젯 모습을 바로 확인할 수 있습니다. 위젯 이름의 중복 접두사를 제거해 제목이 잘리지 않도록 개선했으며, v1.0.3의 모든 개선 사항(Co27 아이콘, 1×1 미니 녹음 위젯, 원문만 복사, 오프라인 녹음·잠금 해제 개선)을 포함합니다."
+    "zh-Hans": "v1.0.3 (4171)：修复 1×1 与 2×2 录音桌面小组件在小米 HyperOS 等非方形桌面格子中被裁边拉长的问题，改用透明底座与 1:1 等比圆角拉丝铝图（内置待机黑孔与录音红灯双态），完整保留圆形凹槽与右上角状态孔；同步更新小组件选择器预览图。包含 v1.0.3 全部新特性与修复。",
+    "zh-Hant": "v1.0.3 (4171)：修復 1×1 與 2×2 錄音桌面小工具在小米 HyperOS 等非方形桌面格中被裁邊拉長的問題，改用透明底座與 1:1 等比圓角拉絲鋁圖（內建待機黑孔與錄音紅燈雙態），完整保留圓形凹槽與右上角狀態孔；同步更新小工具選擇器預覽圖。包含 v1.0.3 全部新特性與修復。",
+    "en": "v1.0.3 (4171): Fixed cropping and vertical stretching on the 1×1 and 2×2 record home widgets on non-square launcher grids such as Xiaomi HyperOS by switching to a transparent root with aspect-locked 1:1 anodized aluminum artwork (including built-in idle pinhole and active red LED states), keeping the circular CNC basin intact on every launcher; synced widget picker previews. Includes all v1.0.3 upgrades.",
+    "ja": "v1.0.3 (4171)：Xiaomi HyperOS などの縦長ホーム画面グリッドで 1×1・2×2 録音ウィジェットの左右が切り抜かれる不具合を修正しました。透明ベースと 1:1 等倍のアルマイト円角アートワーク（待機ピンホール／録音赤色 LED を内蔵）に切り替え、どの端末でも円形凹部と右上インジケーターを完全に表示します。v1.0.3 の全改善を含みます。",
+    "ko": "v1.0.3 (4171): Xiaomi HyperOS 등 정사각형이 아닌 홈 화면 격자에서 1×1 및 2×2 녹음 위젯의 좌우가 잘리고 세로로 늘어나던 문제를 수정했습니다. 투명 배경과 1:1 비율의 아노다이징 알루미늄 아트워크(대기 핀홀 및 녹음 빨간 LED 내장)로 전환해 모든 런처에서 원형 오목부와 상태 표시등을 온전히 표시합니다. v1.0.3의 모든 개선 사항을 포함합니다."
   },
-  "mirrorApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.3-4170/app-release.apk",
-  "mirrorLiteApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.3-4170/app-ota-lite.apk"
+  "mirrorApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.3-4171/app-release.apk",
+  "mirrorLiteApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.3-4171/app-ota-lite.apk"
 }

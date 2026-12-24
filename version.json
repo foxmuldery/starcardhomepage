@@ -1,17 +1,24 @@
 {
-  "version": "1.0.2",
-  "buildNumber": 4168,
+  "version": "1.0.3",
+  "buildNumber": 4169,
   "channel": "beta",
-  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.2-4168/app-release.apk",
-  "sha256": "260ff7e8dcbbd091c6f5c763ce2f0e5d892c4a31536616cec54369cfc53c93bf",
-  "size": 208740560,
-  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.2-4168/app-ota-lite.apk",
-  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.2-4168/app-ota-lite.apk",
-  "liteSha256": "3e870957132a072fde8cfb2e63987bb19a253f0d4df59fd2ca0d3574f9403041",
-  "liteSize": 48571672,
-  "publishedAt": "2026-12-23T15:04:12+08:00",
+  "apkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4169/app-release.apk",
+  "sha256": "512b870ca77e92c5e083f53631730dc56b04af9616d84ed8b93f5dcf85be7380",
+  "size": 207783772,
+  "liteApkUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4169/app-ota-lite.apk",
+  "liteDownloadUrl": "https://github.com/foxmuldery/starcardhomepage/releases/download/v1.0.3-4169/app-ota-lite.apk",
+  "liteSha256": "8fb6bfa377283e41d6a40e6aa050d7fe17aefb961cfd79526aaaff2c16c58f6a",
+  "liteSize": 47614764,
+  "publishedAt": "2026-12-24T11:42:31+08:00",
   "forceUpdate": false,
-  "releaseNotes": "正式版 v1.0.2 (4168)：新增 4 款中文字体即时切换（系统默认/宋体衬线/霞鹜文楷/等宽字体）；新增 Wear OS 手表协同与机械表盘入口；大幅加固离线语音转写、热更新回滚防死循环、前台录音防误杀、手表音频原子落盘与折叠屏隐私锁；修复首页两行中文语音卡底边微裁与 Pro 页买断跳转官网。",
-  "mirrorApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.2-4168/app-release.apk",
-  "mirrorLiteApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.2-4168/app-ota-lite.apk"
+  "releaseNotes": "v1.0.3 (4169)：换上全新 Co27 图标并修复安卓各桌面形状裁切（简体中文仍称「留声闪记」，海外语言统一使用 Co27）；新增 1×1 迷你一键闪录桌面小组件并支持将 2×2 缩小至 1×1；主界面多选新增「复制文本」按钮，仅复制所选纯原文（不含时间、编号与署名）；优化离线录音拼接与防尘罩解锁过渡，新增多语种更新说明与授权网络容灾。",
+  "notesI18n": {
+    "zh-Hans": "v1.0.3 (4169)：换上全新 Co27 图标并修复安卓各桌面形状裁切（简体中文仍称「留声闪记」，海外语言统一使用 Co27）；新增 1×1 迷你一键闪录桌面小组件并支持将 2×2 缩小至 1×1；主界面多选新增「复制文本」按钮，仅复制所选纯原文（不含时间、编号与署名）；优化离线录音拼接与防尘罩解锁过渡，新增多语种更新说明与授权网络容灾。",
+    "zh-Hant": "v1.0.3 (4169)：換上全新 Co27 圖示並修復安卓各桌面形狀裁切（簡體中文仍稱「留声闪记」，非簡中語系桌面統一改稱 Co27）；新增 1×1 迷你一鍵閃錄桌面小工具並支援將 2×2 縮小至 1×1；主畫面多選新增「複製文字」按鈕，僅複製所選純原文（不含時間、編號與署名）；最佳化離線錄音拼接與防塵罩解鎖過渡，新增多語系更新說明與授權網路容錯。",
+    "en": "v1.0.3 (4169): New Co27 app icon with proper Android adaptive safe-zone margins across all launcher shapes (Simplified Chinese keeps its original Chinese name; all other locales use Co27); new 1×1 mini one-tap record home widget, plus resizing support for the 2×2 widget down to 1×1; new Copy Text button in home multi-select that copies only the selected plain text with no timestamps, numbering, or footer; improved offline PCM handoff, dust-cover unlock transition, multi-language release notes, and license network failover.",
+    "ja": "v1.0.3 (4169)：新しい Co27 アプリアイコンに刷新し、各種 Android ホーム画面での切り抜きを修正（簡体字中国語は従来の名称を維持し、その他の言語は Co27 を使用）。アイコン1つ分の 1×1 ミニ録音ウィジェットを追加し、既存の 2×2 ウィジェットも 1×1 への縮小に対応。ホーム複数選択バーに本文だけをコピーする「コピー」ボタンを追加（時刻・番号・署名なし）。オフライン録音の結合処理、プライバシー解除のアニメーション、多言語アップデート案内、ライセンス通信のフォールバックを改善。",
+    "ko": "v1.0.3 (4169): 새로운 Co27 앱 아이콘을 적용하고 다양한 Android 홈 화면 모양에서의 잘림 현상을 수정했습니다(중국어 간체는 기존 명칭 유지, 그 외 언어는 Co27 사용). 아이콘 크기의 1×1 미니 원탭 녹음 위젯을 추가했으며 기존 2×2 위젯도 1×1로 축소할 수 있습니다. 홈 다중 선택 바에 시간·번호·서명 없이 선택한 원문 텍스트만 복사하는「복사」버튼을 추가했습니다. 오프라인 녹음 이어붙이기, 잠금 해제 전환, 다국어 업데이트 안내 및 라이선스 네트워크 복원력을 개선했습니다."
+  },
+  "mirrorApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.3-4169/app-release.apk",
+  "mirrorLiteApkUrl": "https://fm-release.foxlaoy.com/v1/download/v1.0.3-4169/app-ota-lite.apk"
 }
